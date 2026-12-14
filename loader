@@ -186,6 +186,10 @@ local universeGames = {
         name = "Anime Pixel Legends",
         url = BASE_URL .. "AnimePixelLegends"
     },
+    [10775691788] = {
+        name = "ThrowAnEggIntoSpace",
+        url = BASE_URL .. "ThrowAnEggIntoSpace"
+    },
 }
 local StarterGui = game:GetService("StarterGui")
 local currentPlaceId = game.PlaceId
